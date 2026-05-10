@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>i-Friend | Smart Parenting Control & AI Assistance</title>
+    <meta name="description" content="i-Friend is a cutting-edge parental control application that uses AI to provide deep insights and secure control over child digital safety.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">i-Friend</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#developer">Developer</a></li>
+                <li><a href="#" class="btn btn-primary" style="padding: 10px 25px;">Download</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>Smart <span>Parenting Control</span> for the Digital Age</h1>
+                    <p>i-Friend empowers parents with real-time tracking, AI-driven activity reports, and seamless device control to ensure child safety online.</p>
+                    <div class="hero-actions">
+                        <a href="#features" class="btn btn-primary">See Features</a>
+                    </div>
+                </div>
+                <div class="hero-mockup">
+                    <img src="app-screenshot/01 (1).jpg" alt="i-Friend App Home">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2 style="font-size: 2.5rem; margin-bottom: 15px;">Advanced Safety Features</h2>
+                <p>Built with sophisticated programmatic logic to provide maximum security.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>AI Reports</h3>
+                    <p>Programmed an intelligent engine that analyzes usage patterns and generates comprehensive digital safety reports for parents.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Smart Sleep Mode</h3>
+                    <p>Custom logic for automated device locking during scheduled hours to ensure healthy digital habits.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real-time Tracking</h3>
+                    <p>Sophisticated background sync engine that monitors app usage and screen time with minimal battery impact.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="dev-section">
+        <div class="container">
+            <div class="dev-card">
+                <div class="dev-info">
+                    <h2 class="rtl">المطور: إسلام صالح</h2>
+                    <h3 class="rtl">Senior Flutter Developer</h3>
+                    <p class="rtl" style="font-size: 1.1rem; color: var(--text-muted);">
+                        متخصص في بناء تطبيقات الأنظمة المعقدة والتحكم في الأجهزة والذكاء الاصطناعي. قمت ببرمجة هذا التطبيق ليكون حلاً متكاملاً يجمع بين الأداء العالي والأمان الفائق.
+                    </p>
+                    <ul class="tech-list rtl">
+                        <li>برمجة محركات تتبع الاستخدام</li>
+                        <li>تكامل أنظمة الذكاء الاصطناعي</li>
+                        <li>إدارة الحالة المتقدمة (Bloc)</li>
+                        <li>برمجة أنظمة التحكم عن بعد</li>
+                    </ul>
+                    <div style="margin-top: 30px; display: flex; gap: 15px;" class="rtl">
+                        <a href="https://github.com/eslamsaleeh98" class="btn btn-primary">GitHub Profile</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 i-Friend Project. Built by Eslam Saleh.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
